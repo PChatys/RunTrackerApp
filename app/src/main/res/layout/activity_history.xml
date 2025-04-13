@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/historyLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Przyciski u góry -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"
+        android:padding="4dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/homeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Powrót"
+            android:textColor="@android:color/white"
+            app:backgroundTint="@color/sky_blue"
+            app:icon="@drawable/ic_home"
+            app:iconPadding="20dp"
+            app:iconTint="@android:color/white"
+            app:iconGravity="textStart"
+            android:layout_marginEnd="8dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/refreshButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Odśwież"
+            android:textColor="@android:color/white"
+            app:backgroundTint="@color/sky_blue"
+            app:icon="@drawable/ic_refresh"
+            app:iconPadding="20dp"
+            app:iconTint="@android:color/white"
+            app:iconGravity="textStart"/>
+    </LinearLayout>
+
+    <!-- Lista tras -->
+    <ListView
+        android:id="@+id/routeListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:dividerHeight="1dp"/>
+</LinearLayout>

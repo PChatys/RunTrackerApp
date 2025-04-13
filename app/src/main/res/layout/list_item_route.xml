@@ -1,0 +1,58 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical">
+
+    <!-- Lewa część: nazwa i dystans -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1">
+
+        <!-- Nazwa trasy -->
+        <TextView
+            android:id="@+id/routeNameTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nazwa trasy"
+            android:textSize="16sp" />
+
+        <!-- Dystans -->
+        <TextView
+            android:id="@+id/distanceTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.00 m"
+            android:textSize="14sp"
+            android:textColor="#888888"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+
+    <!-- Przycisk Pokaż -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/showButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trasa"
+        android:textColor="@android:color/white"
+        app:backgroundTint="@color/sky_blue"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Przycisk Usuń -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/deleteButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        app:backgroundTint="@color/sky_blue"
+        app:icon="@drawable/ic_delete"
+        app:iconSize="28dp"
+        app:iconGravity="top"
+        android:text=""
+        app:cornerRadius="24dp"
+        android:contentDescription="Usuń"
+        android:layout_gravity="center" />
+</LinearLayout>
