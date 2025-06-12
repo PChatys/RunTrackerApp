@@ -52,6 +52,13 @@ public class AppConstraint {
 ├── TrackingActivity.java        // Rejestracja biegu
 ```
 ## Zrzuty ekranu
+### Główny Widok Aplikacji 
+
 ![Screenshot_20250604_150855_Run_Track_App](https://github.com/user-attachments/assets/999edd31-6b79-4b16-a5f5-90e21314e7d5)
 
+### Historia Aplikacji 
+![image](https://github.com/user-attachments/assets/2d0ea98e-a0ea-49f1-9702-16c882c78f5b)
+
+### Powiadomienia 
 ![Screenshot_20250604_150550_Run_Track_App](https://github.com/user-attachments/assets/db657b49-9bf5-403e-ab9a-55c25fa8d859)
+
