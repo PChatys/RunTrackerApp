@@ -54,7 +54,8 @@ public class AppConstraint {
 ## Zrzuty ekranu
 ### Główny Widok Aplikacji 
 
-![Screenshot_20250604_150855_Run_Track_App](https://github.com/user-attachments/assets/999edd31-6b79-4b16-a5f5-90e21314e7d5)
+![image](https://github.com/user-attachments/assets/a09a9638-978b-4ef8-a881-a0cba043f9a3)
+
 
 ### Historia Aplikacji 
 ![image](https://github.com/user-attachments/assets/2d0ea98e-a0ea-49f1-9702-16c882c78f5b)
