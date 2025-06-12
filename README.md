@@ -1,4 +1,4 @@
-# 🏃‍♂️ Run Track App
+# 🏃‍♂️ Run Track App (Autor: Patryk Chatys)
 
 Aplikacja mobilna na Androida służąca do śledzenia tras biegowych z wykorzystaniem GPS oraz bazy danych **InfluxDB**. Pozwala rejestrować przebieg trasy, przeglądać historię biegów i wizualizować je na mapie.
 
