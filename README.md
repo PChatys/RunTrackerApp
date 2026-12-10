@@ -1,39 +1,37 @@
-# 🏃‍♂️ Run Track App (Autor: Patryk Chatys)
+# 🏃‍♂️ Run Track App (Author: Patryk Chatys)
 
-Aplikacja mobilna na Androida służąca do śledzenia tras biegowych z wykorzystaniem GPS oraz bazy danych **InfluxDB**. Pozwala rejestrować przebieg trasy, przeglądać historię biegów i wizualizować je na mapie.
+An Android mobile application for tracking running routes using GPS and an **InfluxDB** database. It allows users to record runs in real time, browse route history, and visualize saved routes on a map.
 
-## 📱 Funkcje
+## 📱 Features
 
-- Rejestrowanie trasy biegu w czasie rzeczywistym z pomocą GPS.
-- Wyświetlanie bieżących statystyk (czas, dystans) w powiadomieniu.
-- Zapis trasy (punkty GPS + podsumowanie) do bazy **InfluxDB**.
-- Przeglądanie historii zapisanych tras.
-- Wyświetlanie trasy na mapie (OpenStreetMap).
-- Filtrowanie i wygładzanie danych GPS z wykorzystaniem **filtru Kalmana**.
+- Real-time running route tracking via GPS.
+- Live statistics (time, distance) displayed in a persistent notification.
+- Saving routes (GPS coordinates + run summary) to **InfluxDB**.
+- Browsing the history of saved runs.
+- Route visualization on an interactive map (OpenStreetMap).
+- GPS data filtering and smoothing using a **Kalman filter**.
 
-## 🧱 Technologie
+## 🧱 Tech Stack
 
 - **Java**, **Android SDK**
-- **InfluxDB 2.x** (cloud lub lokalnie)
+- **InfluxDB 2.x** (Cloud or local instance)
 - **osmdroid** (OpenStreetMap)
-- **Live Location Service** + `NotificationManager`
-- **Kalman Filter** do wygładzania danych GPS
+- **Foreground Location Service** + `NotificationManager`
+- **Kalman Filter** for GPS signal smoothing
 
-## 🗺️ Widoki
+## 🗺️ App Components & Views
 
-- `MainActivity` – główny ekran startowy.
-- `TrackingActivity` – rejestrowanie trasy biegu.
-- `HistoryActivity` – lista zapisanych tras.
-- `MapActivity` – wizualizacja trasy na mapie.
-- `LocationService` – działający w tle serwis GPS z powiadomieniem.
+- `MainActivity` – main launch screen.
+- `TrackingActivity` – real-time run recording screen.
+- `HistoryActivity` – list of saved routes.
+- `MapActivity` – route visualization on the map.
+- `LocationService` – background GPS tracking service with live notifications.
 
-## 🔐 Ustawienia InfluxDB
+## 🔐 InfluxDB Configuration
 
-W pliku `AppConstraint.java` ustaw dane połączenia:
+Configure your database credentials in `AppConstraint.java`:
 
 ```java
-
-
 public class AppConstraint {
     public static final String INFLUXDB_URL = "https://your-influxdb-url";
     public static final String INFLUXDB_TOKEN = "your-token";
@@ -41,16 +39,40 @@ public class AppConstraint {
     public static final String BUCKET = "your-bucket";
 }
 ```
-## 📂 Struktura projektu (moduły)
+
+## 📂 Project Structure
+
+```text
+├── AppConstraint.java           // Configuration constants
+├── LocationService.java         // Background location tracking service
+├── KalmanFilter.java            // GPS data smoothing
+├── MapActivity.java             // Map visualization
+├── RouteListAdapter.java        // RecyclerView/ListView adapter for routes
+├── HistoryActivity.java         // Run history screen
+├── TrackingActivity.java        // Active run recording screen
 ```
-├── AppConstraint.java           // Stałe konfiguracyjne
-├── LocationService.java         // Serwis śledzący lokalizację
-├── KalmanFilter.java            // Wygładzanie danych
-├── MapActivity.java             // Wyświetlanie mapy
-├── RouteListAdapter.java        // Adapter listy tras
-├── HistoryActivity.java         // Historia biegów
-├── TrackingActivity.java        // Rejestracja biegu
+
+## 📸 Screenshots
+
+| Main View | Route History | Live Notification |
+| :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/a09a9638-978b-4ef8-a881-a0cba043f9a3" width="240" alt="Main View" /> | <img src="https://github.com/user-attachments/assets/2d0ea98e-a0ea-49f1-9702-16c882c78f5b" width="240" alt="Route History" /> | <img src="https://github.com/user-attachments/assets/db657b49-9bf5-403e-ab9a-55c25fa8d859" width="240" alt="Notifications" /> |
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Zrzuty ekranu
 ### Główny Widok Aplikacji 
 
