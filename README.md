@@ -51,9 +51,6 @@ public class AppConstraint {
 ├── HistoryActivity.java         // Run history screen
 ├── TrackingActivity.java        // Active run recording screen
 ```
-
-## 📸 Screenshots
-
 ## 📸 Screenshots
 
 <div align="center">
@@ -80,30 +77,3 @@ public class AppConstraint {
     </tr>
   </table>
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Zrzuty ekranu
-### Główny Widok Aplikacji 
-
-![image](https://github.com/user-attachments/assets/a09a9638-978b-4ef8-a881-a0cba043f9a3)
-
-
-### Historia Aplikacji 
-![image](https://github.com/user-attachments/assets/2d0ea98e-a0ea-49f1-9702-16c882c78f5b)
-
-### Powiadomienia 
-![Screenshot_20250604_150550_Run_Track_App](https://github.com/user-attachments/assets/db657b49-9bf5-403e-ab9a-55c25fa8d859)
-
