@@ -54,10 +54,32 @@ public class AppConstraint {
 
 ## 📸 Screenshots
 
-| Main View | Route History | Live Notification |
-| :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/a09a9638-978b-4ef8-a881-a0cba043f9a3" width="240" alt="Main View" /> | <img src="https://github.com/user-attachments/assets/2d0ea98e-a0ea-49f1-9702-16c882c78f5b" width="240" alt="Route History" /> | <img src="https://github.com/user-attachments/assets/db657b49-9bf5-403e-ab9a-55c25fa8d859" width="240" alt="Notifications" /> |
-```
+## 📸 Screenshots
+
+<div align="center">
+  <table>
+    <tr>
+      <th align="center">Main View</th>
+      <th align="center">Route History</th>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://github.com/user-attachments/assets/a09a9638-978b-4ef8-a881-a0cba043f9a3" width="240" alt="Main View" />
+      </td>
+      <td align="center">
+        <img src="https://github.com/user-attachments/assets/2d0ea98e-a0ea-49f1-9702-16c882c78f5b" width="240" alt="Route History" />
+      </td>
+    </tr>
+    <tr>
+      <th align="center" colspan="2">Live Notification</th>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <img src="https://github.com/user-attachments/assets/db657b49-9bf5-403e-ab9a-55c25fa8d859" width="420" alt="Notifications" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 
 
